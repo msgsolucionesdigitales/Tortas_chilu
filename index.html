@@ -25,7 +25,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .sw[aria-pressed=true]{box-shadow:0 0 0 4px #FFFFFF,0 0 0 7px #6A2396}
 .mnav{display:none}
 @media (max-width:860px){.nav{display:none!important}.mnav{display:block!important}}
-@media (max-width:760px){.wa{right:18px!important;bottom:16px!important;width:58px!important;height:58px!important}.pie{padding-bottom:96px!important}.cred{padding-left:0!important;padding-right:0!important}}
+@media (max-width:935px){.sello{order:-1}.sello img{max-width:230px!important}.portada{gap:22px!important;padding-top:8px!important;padding-bottom:56px!important}}
+@media (max-width:760px){.pie-marca{gap:2px 16px!important}.pie-marca img{width:76px!important;height:76px!important}.pie-redes{box-sizing:border-box;flex:1 0 100%;padding-left:82px;margin:0!important}.wa{right:18px!important;bottom:16px!important;width:58px!important;height:58px!important}.pie{padding-bottom:96px!important}.cred{padding-left:0!important;padding-right:0!important}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 [hidden]{display:none!important}
 .foto{position:relative}
@@ -57,7 +58,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 </header>
 
 <section style="background: #FED4D6">
-<div style="max-width: 1160px; margin: 0 auto; padding: 36px 24px 84px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 48px; align-items: center">
+<div class="portada" style="max-width: 1160px; margin: 0 auto; padding: 36px 24px 84px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 48px; align-items: center">
 <div style="display: flex; flex-direction: column; gap: 24px; align-items: flex-start">
 <h1 style="margin: 0; font-family: 'Mountains of Christmas', Georgia, serif; font-weight: 700; font-size: clamp(50px, 6.2vw, 80px); line-height: 1.02; color: #6A2396; text-wrap: balance">Pastelería de diseño para tu festejo</h1>
 <p style="margin: 0; font-size: 21px; max-width: 30em; text-wrap: pretty">Tortas hechas por encargo en Rosario Centro. Tomamos pedidos con anticipación y hacemos envíos.</p>
@@ -66,7 +67,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 <a href="https://www.instagram.com/tortas_chilu/" target="_blank" rel="noopener" style="font-weight: 700; padding: 12px 0; color: #6A2396">Ver tortas en Instagram</a>
 </div>
 </div>
-<div style="display: flex; justify-content: center">
+<div class="sello" style="display: flex; justify-content: center">
 <img src="img/logo.webp" alt="Logo de Tortas Chilu Pastelería, con un cupcake rosa y un corazón" style="width: 100%; max-width: 540px; height: auto; aspect-ratio: 1 / 1; display: block">
 </div>
 </div>
@@ -215,12 +216,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 
 <footer class="pie" style="background: #3B1352; color: #FFFFFF; padding: 52px 24px 30px">
 <div style="max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px">
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px 28px">
+<div class="pie-marca" style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px 28px">
 <img src="img/logo.webp" alt="Tortas Chilu Pastelería" style="width: 132px; height: 132px; display: block">
 <div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px">
 <p style="margin: 0"><strong style="font-size: 20px">Pastelería de diseño</strong><br>Rosario Centro, Santa Fe</p>
 </div>
-<div style="display: flex; gap: 8px; margin: 0 -10px">
+<div class="pie-redes" style="display: flex; gap: 8px; margin: 0 -10px">
 <a class="red" href="https://www.instagram.com/tortas_chilu/" target="_blank" rel="noopener" aria-label="Instagram de Tortas Chilu" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 10px; color: #FFFFFF"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" style="display: block"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg></a>
 <a class="red" href="https://www.facebook.com/tortaschilu" target="_blank" rel="noopener" aria-label="Facebook de Tortas Chilu" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 10px; color: #FFFFFF"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" style="display: block"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
 </div>
