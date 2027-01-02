@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tortas Chilu, pastelería de diseño en Rosario Centro</title>
-<meta name="description" content="Pastelería de diseño en Rosario Centro. Tortas por encargo, pedidos con anticipación y envíos.">
+<meta name="description" content="Pastelería de diseño en Rosario Centro: tortas personalizadas, cookies decoradas y pastelería clásica. Por encargo y con envíos.">
 <meta name="theme-color" content="#FED4D6">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Mountains+of+Christmas:wght@700&display=swap">
@@ -24,10 +24,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .sw{border:2px solid #1B1020;box-shadow:none}
 .sw[aria-pressed=true]{box-shadow:0 0 0 4px #FFFFFF,0 0 0 7px #6A2396}
 .mnav{display:none}
-@media (max-width:860px){.nav{display:none!important}.mnav{display:block!important}}
+@media (max-width:980px){.nav{display:none!important}.mnav{display:block!important}}
 @media (max-width:935px){.sello{order:-1}.sello img{max-width:230px!important}.portada{gap:22px!important;padding-top:8px!important;padding-bottom:56px!important}}
 @media (max-width:760px){.pie-marca{gap:2px 16px!important}.pie-marca img{width:76px!important;height:76px!important}.pie-redes{flex:1 0 100%;justify-content:center;margin:6px 0 0!important}.wa{right:18px!important;bottom:16px!important;width:58px!important;height:58px!important}.pie{padding-bottom:96px!important}.cred{padding-left:0!important;padding-right:0!important}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (max-width:760px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}}
 [hidden]{display:none!important}
 .foto{position:relative}
 .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -39,18 +40,22 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 <header style="background: #FED4D6">
 <div style="max-width: 1160px; margin: 0 auto; padding: 18px 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
 <a href="#inicio" style="font-family: 'Mountains of Christmas', Georgia, serif; font-weight: 700; font-size: 32px; line-height: 1.1; color: #6A2396; text-decoration: none; padding: 6px 0">Tortas Chilu</a>
-<nav class="nav" aria-label="Principal" style="display: flex; align-items: center; gap: 28px; font-weight: 700; font-size: 17px">
-<a href="#idea" style="color: #3B1352; text-decoration: none; padding: 10px 0">Armá tu idea</a>
-<a href="#pedidos" style="color: #3B1352; text-decoration: none; padding: 10px 0">Cómo pedir</a>
-<a href="#tortas" style="color: #3B1352; text-decoration: none; padding: 10px 0">Postres</a>
+<nav class="nav" aria-label="Principal" style="display: flex; align-items: center; gap: 26px; font-weight: 700; font-size: 17px">
+<a href="#postres" style="color: #3B1352; text-decoration: none; padding: 10px 0">Postres</a>
+<a href="#pedido" style="color: #3B1352; text-decoration: none; padding: 10px 0">Armá tu pedido</a>
+<a href="#como-pedir" style="color: #3B1352; text-decoration: none; padding: 10px 0">Cómo pedir</a>
+<a href="#sobre-mi" style="color: #3B1352; text-decoration: none; padding: 10px 0">Sobre mí</a>
+<a href="#essen" style="color: #3B1352; text-decoration: none; padding: 10px 0">Línea Essen</a>
 <a href="#envios" style="color: #3B1352; text-decoration: none; padding: 10px 0">Envíos</a>
 </nav>
 <details class="mnav" style="position: relative">
 <summary style="list-style: none; cursor: pointer; padding: 10px 20px; min-height: 24px; border: 2px solid #6A2396; border-radius: 999px; font-weight: 700">Menú</summary>
 <nav aria-label="Menú para celular" style="position: absolute; right: 0; top: 58px; z-index: 10; width: 210px; background: #FFFFFF; border: 2px solid #6A2396; border-radius: 18px; padding: 10px 20px; display: flex; flex-direction: column; font-weight: 700">
-<a href="#idea" style="color: #3B1352; text-decoration: none; padding: 10px 0">Armá tu idea</a>
-<a href="#pedidos" style="color: #3B1352; text-decoration: none; padding: 10px 0">Cómo pedir</a>
-<a href="#tortas" style="color: #3B1352; text-decoration: none; padding: 10px 0">Postres</a>
+<a href="#postres" style="color: #3B1352; text-decoration: none; padding: 10px 0">Postres</a>
+<a href="#pedido" style="color: #3B1352; text-decoration: none; padding: 10px 0">Armá tu pedido</a>
+<a href="#como-pedir" style="color: #3B1352; text-decoration: none; padding: 10px 0">Cómo pedir</a>
+<a href="#sobre-mi" style="color: #3B1352; text-decoration: none; padding: 10px 0">Sobre mí</a>
+<a href="#essen" style="color: #3B1352; text-decoration: none; padding: 10px 0">Línea Essen</a>
 <a href="#envios" style="color: #3B1352; text-decoration: none; padding: 10px 0">Envíos</a>
 </nav>
 </details>
@@ -61,10 +66,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 <div class="portada" style="max-width: 1160px; margin: 0 auto; padding: 36px 24px 84px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 48px; align-items: center">
 <div style="display: flex; flex-direction: column; gap: 24px; align-items: flex-start">
 <h1 style="margin: 0; font-family: 'Mountains of Christmas', Georgia, serif; font-weight: 700; font-size: clamp(50px, 6.2vw, 80px); line-height: 1.02; color: #6A2396; text-wrap: balance">Pastelería de diseño para tu festejo</h1>
-<p style="margin: 0; font-size: 21px; max-width: 30em; text-wrap: pretty">Tortas hechas por encargo en Rosario Centro. Tomamos pedidos con anticipación y hacemos envíos.</p>
+<p style="margin: 0; font-size: 21px; max-width: 30em; text-wrap: pretty">Cada pieza es personalizada y está hecha con amor, pensada solo para tu celebración. Trabajamos por encargo en Rosario Centro y hacemos envíos.</p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px">
-<a class="b" href="#idea" style="display: inline-flex; align-items: center; min-height: 54px; box-sizing: border-box; padding: 12px 30px; border-radius: 999px; background: #6A2396; color: #FFFFFF; font-weight: 900; font-size: 19px; text-decoration: none">Armá tu idea</a>
-<a href="https://www.instagram.com/tortas_chilu/" target="_blank" rel="noopener" style="font-weight: 700; padding: 12px 0; color: #6A2396">Ver tortas en Instagram</a>
+<a class="b" href="#pedido" style="display: inline-flex; align-items: center; min-height: 54px; box-sizing: border-box; padding: 12px 30px; border-radius: 999px; background: #6A2396; color: #FFFFFF; font-weight: 900; font-size: 19px; text-decoration: none">Armá tu pedido</a>
+<a href="#postres" style="font-weight: 700; padding: 12px 0; color: #6A2396">Ver trabajos realizados</a>
 </div>
 </div>
 <div class="sello" style="display: flex; justify-content: center">
@@ -74,14 +79,58 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 <div aria-hidden="true" style="height: 20px; background: conic-gradient(from 135deg at 50% 0, #FFFFFF 90deg, transparent 0) 50% 0 / 40px 20px repeat-x"></div>
 </section>
 
-<section id="idea" style="max-width: 1160px; margin: 0 auto; padding: 72px 24px 96px; display: flex; flex-direction: column; gap: 40px">
+<section id="postres" style="max-width: 1160px; margin: 0 auto; padding: 72px 24px 96px; display: flex; flex-direction: column; gap: 72px">
+<div style="display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 14px 32px">
+<h2 style="margin: 0; font-family: 'Mountains of Christmas', Georgia, serif; font-weight: 700; font-size: clamp(40px, 4.6vw, 58px); line-height: 1.06; color: #6A2396">Trabajos realizados</h2>
+<a href="https://www.instagram.com/tortas_chilu/" target="_blank" rel="noopener" style="font-weight: 700; padding: 10px 0">Ver más en @tortas_chilu</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; max-width: 640px">
+<h3 style="margin: 0; font-family: 'Mountains of Christmas', Georgia, serif; font-weight: 700; font-size: clamp(31px, 3vw, 38px); line-height: 1.12; color: #6A2396">Tortas personalizadas</h3>
+<p style="margin: 0; font-size: 19px; text-wrap: pretty">Para cumpleaños y eventos. Diseñamos cada torta a partir de tu idea, tu temática y tus colores.</p>
+</div>
+<div class="g4" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px">
+<img loading="lazy" src="img/torta-casamiento.webp" alt="Torta de casamiento de dos pisos, color marfil, con iniciales doradas" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 20px">
+<img loading="lazy" src="img/torta-flores.webp" alt="Torta blanca con flores de crema rojas y rosadas y perlas doradas" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 20px">
+<img loading="lazy" src="img/torta-trebol.webp" alt="Torta con forma de galera verde, con un trébol y un duende modelado" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 20px">
+<img loading="lazy" src="img/torta-corazones.webp" alt="Torta de cumpleaños con corazones rosas, una tiara y una vela de corazón" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 20px">
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 28px 56px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: 'Mountains of Christmas', Georgia, serif; font-weight: 700; font-size: clamp(31px, 3vw, 38px); line-height: 1.12; color: #6A2396">Cookies decoradas</h3>
+<p style="margin: 0; font-size: 19px; text-wrap: pretty">Para regalar, como souvenir o con la marca de tu empresa en un evento. Las hacemos con la forma y el diseño que necesites.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px">
+<img loading="lazy" src="img/cookies-flores.webp" alt="Ramo de cookies decoradas con forma de flores, envuelto en papel madera" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 20px">
+<img loading="lazy" src="img/cookies-lemon.webp" alt="Bandeja de cookies redondas con un limón y la palabra Lemon" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 20px">
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 6px; max-width: 640px">
+<h3 style="margin: 0; font-family: 'Mountains of Christmas', Georgia, serif; font-weight: 700; font-size: clamp(31px, 3vw, 38px); line-height: 1.12; color: #6A2396">Pastelería clásica</h3>
+<p style="margin: 0; font-size: 19px; text-wrap: pretty">Tartas dulces, tortas tradicionales, alfajores, box dulces y desayunos.</p>
+</div>
+<div class="g4" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px">
+<img loading="lazy" src="img/box-cumple.webp" alt="Box dulce de cumpleaños con brownie, tarta, alfajores y budines" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 20px; grid-column: span 2; grid-row: span 2">
+<img loading="lazy" src="img/tarta-lima.webp" alt="Tarta de lima con copos de crema y, detrás, una torta de chocolate con frutos rojos" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 20px">
+<img loading="lazy" src="img/alfajores.webp" alt="Alfajores de maicena con dulce de leche y coco" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 20px">
+<img loading="lazy" src="img/red-velvet.webp" alt="Torta red velvet vista desde arriba" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 20px">
+<img loading="lazy" src="img/budines.webp" alt="Dos budines bañados en chocolate blanco con chips y bombones" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 20px">
+</div>
+</div>
+</section>
+
+<section id="pedido" style="background: #F1E7F7">
+<div style="max-width: 1160px; margin: 0 auto; padding: 80px 24px 92px; display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 12px; max-width: 700px">
-<h2 style="margin: 0; font-family: 'Mountains of Christmas', Georgia, serif; font-weight: 700; font-size: clamp(40px, 4.6vw, 58px); line-height: 1.06; color: #6A2396">Armá tu idea</h2>
-<p style="margin: 0; font-size: 20px; text-wrap: pretty">Elegí cómo la imaginás y mandanos el pedido por WhatsApp. El dibujo es un punto de partida: el diseño final lo charlamos con vos.</p>
+<h2 style="margin: 0; font-family: 'Mountains of Christmas', Georgia, serif; font-weight: 700; font-size: clamp(40px, 4.6vw, 58px); line-height: 1.06; color: #6A2396">Armá tu pedido</h2>
+<p style="margin: 0; font-size: 20px; text-wrap: pretty">Elegí qué querés, contanos los detalles y mandanos el pedido por WhatsApp. El diseño final lo definimos con vos.</p>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 48px; align-items: start">
 
-<div style="background: #F1E7F7; border-radius: 28px; padding: 28px 24px 26px; display: flex; flex-direction: column; align-items: center; gap: 14px">
+<div style="background: #FFFFFF; border-radius: 28px; padding: 28px 24px 26px; display: flex; flex-direction: column; align-items: center; gap: 14px">
+<div id="esTorta" style="display: contents">
 <svg viewBox="0 0 400 400" role="img" id="dibujo" aria-label="Torta de 2 pisos, color rosa, con corazón" style="width: 100%; max-width: 480px; height: auto; display: block">
 <g stroke="#1B1020" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
 <path d="M178 352 L168 388 H232 L222 352 Z" fill="#DEC9EA"></path>
@@ -124,9 +173,30 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 </g>
 </g>
 </svg>
+</div>
+<div id="esCookies" style="display: none">
+<img loading="lazy" src="img/cookies-flores.webp" alt="Ramo de cookies decoradas con forma de flores" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 20px; max-width: 480px">
+</div>
+<div id="esClasica" style="display: none">
+<img loading="lazy" src="img/tarta-lima.webp" alt="Tarta de lima con copos de crema" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 20px; max-width: 480px">
+</div>
+<div id="esBox" style="display: none">
+<img loading="lazy" src="img/box-cumple.webp" alt="Box dulce de cumpleaños" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 20px; max-width: 480px">
+</div>
 <p id="resumen" aria-live="polite" style="margin: 0; font-weight: 700; font-size: 19px; text-align: center">Torta de 2 pisos, color rosa, con corazón</p>
 </div>
 
+<div style="display: flex; flex-direction: column; gap: 26px">
+<div role="group" aria-labelledby="l-prod" style="display: flex; flex-direction: column; gap: 10px">
+<span id="l-prod" style="font-weight: 900">¿Qué querés pedir?</span>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<button type="button" class="op" aria-pressed="true" data-grupo="producto" data-valor="torta" style="min-height: 48px; padding: 8px 24px; border-radius: 999px; font: inherit; font-weight: 700; cursor: pointer">Torta personalizada</button>
+<button type="button" class="op" aria-pressed="false" data-grupo="producto" data-valor="cookies" style="min-height: 48px; padding: 8px 24px; border-radius: 999px; font: inherit; font-weight: 700; cursor: pointer">Cookies decoradas</button>
+<button type="button" class="op" aria-pressed="false" data-grupo="producto" data-valor="clasica" style="min-height: 48px; padding: 8px 24px; border-radius: 999px; font: inherit; font-weight: 700; cursor: pointer">Pastelería clásica</button>
+<button type="button" class="op" aria-pressed="false" data-grupo="producto" data-valor="box" style="min-height: 48px; padding: 8px 24px; border-radius: 999px; font: inherit; font-weight: 700; cursor: pointer">Box dulce o desayuno</button>
+</div>
+</div>
+<div id="conDiseno" style="display: contents">
 <div style="display: flex; flex-direction: column; gap: 26px">
 <div role="group" aria-labelledby="l-pisos" style="display: flex; flex-direction: column; gap: 10px">
 <span id="l-pisos" style="font-weight: 900">Pisos</span>
@@ -156,12 +226,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 <button type="button" class="op" aria-pressed="false" data-grupo="deco" data-valor="sin adorno" style="min-height: 48px; padding: 8px 24px; border-radius: 999px; font: inherit; font-weight: 700; cursor: pointer">Sin adorno</button>
 </div>
 </div>
+</div>
+</div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr)); gap: 18px">
-<label style="display: flex; flex-direction: column; gap: 8px; font-weight: 900">Festejo
-<select id="festejo" style="min-height: 52px; box-sizing: border-box; width: 100%; padding: 10px 14px; border: 2px solid #8F6BA6; border-radius: 14px; background: #FFFFFF; color: #3B1352; font: inherit; font-weight: 400"><option value="">Elegí una opción</option><option>Cumpleaños</option><option>Casamiento</option><option>Bautismo o comunión</option><option>Baby shower</option><option>Otro</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-weight: 900">Ocasión
+<select id="festejo" style="min-height: 52px; box-sizing: border-box; width: 100%; padding: 10px 14px; border: 2px solid #8F6BA6; border-radius: 14px; background: #FFFFFF; color: #3B1352; font: inherit; font-weight: 400"><option value="">Elegí una opción</option><option>Cumpleaños</option><option>Casamiento</option><option>Bautismo o comunión</option><option>Baby shower</option><option>Evento empresarial</option><option>Regalo o souvenir</option><option>Otro</option></select></label>
 <label style="display: flex; flex-direction: column; gap: 8px; font-weight: 900">¿Para qué fecha?
 <input type="date" id="fecha" style="min-height: 52px; box-sizing: border-box; width: 100%; padding: 10px 14px; border: 2px solid #8F6BA6; border-radius: 14px; background: #FFFFFF; color: #3B1352; font: inherit; font-weight: 400"></label>
-<label style="display: flex; flex-direction: column; gap: 8px; font-weight: 900">¿Para cuántas personas?
+<label style="display: flex; flex-direction: column; gap: 8px; font-weight: 900"><span id="lbl-cant">¿Para cuántas personas?</span>
 <input type="number" min="1" inputmode="numeric" id="personas" style="min-height: 52px; box-sizing: border-box; width: 100%; padding: 10px 14px; border: 2px solid #8F6BA6; border-radius: 14px; background: #FFFFFF; color: #3B1352; font: inherit; font-weight: 400"></label>
 <label style="display: flex; flex-direction: column; gap: 8px; font-weight: 900">Entrega
 <select id="entrega" style="min-height: 52px; box-sizing: border-box; width: 100%; padding: 10px 14px; border: 2px solid #8F6BA6; border-radius: 14px; background: #FFFFFF; color: #3B1352; font: inherit; font-weight: 400"><option value="">Elegí una opción</option><option>Envío a domicilio</option><option>Retiro en Rosario Centro</option></select></label>
@@ -174,33 +246,46 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 </div>
 </div>
 </div>
+</div>
 </section>
 
-<section id="pedidos" style="background: #F1E7F7">
+<section id="como-pedir">
 <div style="max-width: 1160px; margin: 0 auto; padding: 80px 24px 84px; display: flex; flex-direction: column; gap: 40px">
 <h2 style="margin: 0; font-family: 'Mountains of Christmas', Georgia, serif; font-weight: 700; font-size: clamp(40px, 4.6vw, 58px); line-height: 1.06; color: #6A2396">Pedidos con anticipación</h2>
 <ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 40px">
-<li style="display: flex; flex-direction: column; gap: 8px"><span aria-hidden="true" style="font-family: 'Mountains of Christmas', Georgia, serif; font-weight: 700; font-size: 68px; line-height: 1; color: #B10E13">1</span><h3 style="margin: 0; font-size: 23px; font-weight: 900; line-height: 1.25">Escribinos con tiempo</h3><p style="margin: 0; text-wrap: pretty">Cada torta se hace por encargo. Pedila al menos [CANTIDAD] días antes de tu fecha.</p></li>
+<li style="display: flex; flex-direction: column; gap: 8px"><span aria-hidden="true" style="font-family: 'Mountains of Christmas', Georgia, serif; font-weight: 700; font-size: 68px; line-height: 1; color: #B10E13">1</span><h3 style="margin: 0; font-size: 23px; font-weight: 900; line-height: 1.25">Escribinos con tiempo</h3><p style="margin: 0; text-wrap: pretty">Hacemos cada pedido por encargo. Cuanto antes nos escribas, más fácil es reservar tu fecha.</p></li>
 <li style="display: flex; flex-direction: column; gap: 8px"><span aria-hidden="true" style="font-family: 'Mountains of Christmas', Georgia, serif; font-weight: 700; font-size: 68px; line-height: 1; color: #B10E13">2</span><h3 style="margin: 0; font-size: 23px; font-weight: 900; line-height: 1.25">Definimos el diseño</h3><p style="margin: 0; text-wrap: pretty">Por WhatsApp vemos la temática, el tamaño y los sabores, y te pasamos el presupuesto.</p></li>
-<li style="display: flex; flex-direction: column; gap: 8px"><span aria-hidden="true" style="font-family: 'Mountains of Christmas', Georgia, serif; font-weight: 700; font-size: 68px; line-height: 1; color: #B10E13">3</span><h3 style="margin: 0; font-size: 23px; font-weight: 900; line-height: 1.25">Recibís tu torta</h3><p style="margin: 0; text-wrap: pretty">El día del festejo te la enviamos o la retirás en Rosario Centro.</p></li>
+<li style="display: flex; flex-direction: column; gap: 8px"><span aria-hidden="true" style="font-family: 'Mountains of Christmas', Georgia, serif; font-weight: 700; font-size: 68px; line-height: 1; color: #B10E13">3</span><h3 style="margin: 0; font-size: 23px; font-weight: 900; line-height: 1.25">Recibís tu pedido</h3><p style="margin: 0; text-wrap: pretty">El día acordado te lo enviamos o lo retirás en Rosario Centro.</p></li>
 </ol>
 </div>
 </section>
 
-<section id="tortas" style="max-width: 1160px; margin: 0 auto; padding: 88px 24px 96px; display: flex; flex-direction: column; gap: 36px">
-<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 14px 32px">
-<h2 style="margin: 0; font-family: 'Mountains of Christmas', Georgia, serif; font-weight: 700; font-size: clamp(40px, 4.6vw, 58px); line-height: 1.06; color: #6A2396">Nuestras tortas</h2>
-<a href="https://www.instagram.com/tortas_chilu/" target="_blank" rel="noopener" style="font-weight: 700; padding: 10px 0">Ver más en @tortas_chilu</a>
+<section id="sobre-mi" style="background: #F1E7F7">
+<div style="max-width: 1160px; margin: 0 auto; padding: 84px 24px 92px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 40px 64px; align-items: center">
+<div style="display: flex; justify-content: center">
+<div class="foto" style="width: 100%; max-width: 440px; aspect-ratio: 4 / 5; border-radius: 28px; background: #FED4D6; display: flex; align-items: center; justify-content: center; overflow: hidden; font-weight: 700">Mi foto<img src="img/sobre-mi.jpg" alt="La creadora de Tortas Chilu" onerror="this.remove()"></div>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 20px">
-<div class="foto" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 24px; background: #FED4D6; display: flex; align-items: center; justify-content: center; overflow: hidden; font-weight: 700">Foto de tu torta estrella<img src="img/torta-1.jpg" alt="Torta de diseño de Tortas Chilu" onerror="this.remove()"></div>
-<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-content: start">
-<div class="foto" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 24px; background: #F1E7F7; display: flex; align-items: center; justify-content: center; overflow: hidden; font-weight: 700">Foto de torta<img src="img/torta-2.jpg" alt="Torta de diseño de Tortas Chilu" onerror="this.remove()"></div>
-<div class="foto" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 24px; background: #FED4D6; display: flex; align-items: center; justify-content: center; overflow: hidden; font-weight: 700">Foto de torta<img src="img/torta-3.jpg" alt="Torta de diseño de Tortas Chilu" onerror="this.remove()"></div>
-<div class="foto" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 24px; background: #FED4D6; display: flex; align-items: center; justify-content: center; overflow: hidden; font-weight: 700">Foto de torta<img src="img/torta-4.jpg" alt="Torta de diseño de Tortas Chilu" onerror="this.remove()"></div>
-<div class="foto" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 24px; background: #F1E7F7; display: flex; align-items: center; justify-content: center; overflow: hidden; font-weight: 700">Foto de torta<img src="img/torta-5.jpg" alt="Torta de diseño de Tortas Chilu" onerror="this.remove()"></div>
+<div style="display: flex; flex-direction: column; gap: 28px">
+<h2 style="margin: 0; font-family: 'Mountains of Christmas', Georgia, serif; font-weight: 700; font-size: clamp(40px, 4.6vw, 58px); line-height: 1.06; color: #6A2396">Sobre mí</h2>
+<p style="margin: 0; font-size: 21px; text-wrap: pretty">Soy quien está detrás de Tortas Chilu. Acá no hay dos pedidos iguales: cada uno es personalizado y está hecho con amor.</p>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: 'Mountains of Christmas', Georgia, serif; font-weight: 700; font-size: clamp(31px, 3vw, 38px); line-height: 1.12; color: #6A2396">Mi misión</h3>
+<p style="margin: 0; font-size: 19px; text-wrap: pretty">Crear pastelería artesanal a medida, con dedicación y buen gusto, para que cada celebración tenga su propio sello.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: 'Mountains of Christmas', Georgia, serif; font-weight: 700; font-size: clamp(31px, 3vw, 38px); line-height: 1.12; color: #6A2396">Mi objetivo</h3>
+<p style="margin: 0; font-size: 19px; text-wrap: pretty">Ser referente en pastelería de diseño en Rosario, manteniendo la calidez artesanal y la excelencia en cada detalle.</p>
 </div>
 </div>
+</div>
+</section>
+
+<section id="essen" style="max-width: 1160px; margin: 0 auto; padding: 76px 24px 80px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 48px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h2 style="margin: 0; font-family: 'Mountains of Christmas', Georgia, serif; font-weight: 700; font-size: clamp(40px, 4.6vw, 58px); line-height: 1.06; color: #6A2396">Línea Essen</h2>
+<p style="margin: 0; font-size: 21px">Piezas y accesorios para tu cocina</p>
+</div>
+<a class="b" href="https://wa.me/5493412817195?text=Hola%20Tortas%20Chilu%2C%20quiero%20consultar%20por%20la%20L%C3%ADnea%20Essen%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 54px; box-sizing: border-box; padding: 12px 30px; border-radius: 999px; background: #6A2396; color: #FFFFFF; font-weight: 900; font-size: 19px; text-decoration: none">Consultar por Línea Essen</a>
 </section>
 
 <section id="envios" style="background: #FED4D6">
@@ -239,25 +324,30 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 (function () {
   var WA = 'https://wa.me/5493412817195?text=';
   var COLORES = { 'rosa': '#F49CB2', 'lila': '#C9A2E4', 'celeste': '#A9D3EE', 'verde agua': '#A8DCC8', 'amarillo': '#FBE08A', 'chocolate': '#8A5238' };
-  var s = { pisos: '2', color: 'rosa', deco: 'corazón' };
+  var PROD = { torta: 'Torta personalizada', cookies: 'Cookies decoradas', clasica: 'Pastelería clásica', box: 'Box dulce o desayuno' };
+  var s = { producto: 'torta', pisos: '2', color: 'rosa', deco: 'corazón' };
   var $ = function (id) { return document.getElementById(id); };
   function ver(id, si) { $(id).style.display = si ? '' : 'none'; }
   function actualizar() {
     var n = Number(s.pisos);
-    var resumen = 'Torta de ' + n + (n === 1 ? ' piso' : ' pisos') + ', color ' + s.color + (s.deco === 'sin adorno' ? ', sin adorno' : ', con ' + s.deco);
+    var torta = s.producto === 'torta', porUnidad = s.producto === 'cookies' || s.producto === 'box';
+    var resumen = !torta ? PROD[s.producto] : 'Torta de ' + n + (n === 1 ? ' piso' : ' pisos') + ', color ' + s.color + (s.deco === 'sin adorno' ? ', sin adorno' : ', con ' + s.deco);
     if ($('resumen').textContent !== resumen) $('resumen').textContent = resumen;
     $('dibujo').setAttribute('aria-label', resumen);
     document.querySelectorAll('.base').forEach(function (e) { e.setAttribute('fill', COLORES[s.color]); });
+    var m = { esTorta: torta, conDiseno: torta, esCookies: s.producto === 'cookies', esClasica: s.producto === 'clasica', esBox: s.producto === 'box' };
+    Object.keys(m).forEach(function (k) { $(k).style.display = m[k] ? 'contents' : 'none'; });
+    $('lbl-cant').textContent = porUnidad ? '¿Qué cantidad?' : '¿Para cuántas personas?';
     ver('dos', n > 1); ver('tres', n > 2);
     ver('corazon', s.deco === 'corazón'); ver('flores', s.deco === 'flores'); ver('velitas', s.deco === 'velitas');
     $('arriba').setAttribute('transform', 'translate(200 ' + [250, 170, 100][n - 1] + ')');
     document.querySelectorAll('[data-grupo]').forEach(function (b) {
       b.setAttribute('aria-pressed', String(s[b.dataset.grupo] === b.dataset.valor));
     });
-    var l = ['Hola Tortas Chilu, quiero consultar por una torta.', 'Idea: ' + resumen];
-    if ($('festejo').value) l.push('Festejo: ' + $('festejo').value);
+    var l = ['Hola Tortas Chilu, quiero hacer un pedido.', 'Pedido: ' + resumen];
+    if ($('festejo').value) l.push('Ocasión: ' + $('festejo').value);
     if ($('fecha').value) l.push('Fecha: ' + $('fecha').value.split('-').reverse().join('/'));
-    if ($('personas').value) l.push('Personas: ' + $('personas').value);
+    if ($('personas').value) l.push((porUnidad ? 'Cantidad: ' : 'Personas: ') + $('personas').value);
     if ($('entrega').value) l.push('Entrega: ' + $('entrega').value);
     if ($('idea-texto').value.trim()) l.push('Detalles: ' + $('idea-texto').value.trim());
     $('enviar').href = WA + encodeURIComponent(l.join('\n'));

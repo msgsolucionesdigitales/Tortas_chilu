@@ -7,9 +7,8 @@ Sitio web de Tortas Chilu, pastelería de diseño en Rosario Centro. HTML, CSS y
 | `index.html` | La página completa |
 | `img/` | Logo, ícono de WhatsApp y fotos |
 
-## Antes de publicar
+## Pendiente
 
-- **Fotos:** subir a `img/` cinco fotos con los nombres `torta-1.jpg` a `torta-5.jpg`. Aparecen solas en "Nuestras tortas". La 1 es la grande. Conviene que sean cuadradas.
-- **Anticipación:** en `index.html`, reemplazar `[CANTIDAD]` por los días mínimos para hacer un pedido.
+- **Foto de "Sobre mí":** subir a `img/` una foto vertical (4:5) con el nombre `sobre-mi.jpg`. Aparece sola.
 
 El formulario no guarda datos: arma el mensaje y abre WhatsApp.
